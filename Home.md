@@ -3,7 +3,7 @@
 
 Welcome to the wiki for The Wistar Institute's HPC Cluster (wi-hpc). This wiki is designed to to provide guidance and insight needed to navigate and leverage the capabilities of wi-hpc.
 
-Please see [News](/News.md) for the most up to date annoucments regarding wi-hpc.
+Please see [[News|News.md]] for the most up to date annoucments regarding wi-hpc.
 
 ## About the HPC Cluster
 
